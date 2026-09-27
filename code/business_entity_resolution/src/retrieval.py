@@ -267,6 +267,10 @@ class IDFAddressRetriever:
             return set(scored.keys())
         return _top_k(scored, cap)
 
+    @property
+    def idf(self):
+        return self._idf
+
 
 # ---------------------------------------------------------------------------
 # IDFDigitRetriever
